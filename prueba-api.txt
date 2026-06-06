@@ -1,0 +1,6 @@
+{
+      "estado": "Datos recibidos",
+        "nombre": "Marisol",
+          "mensaje": "Hola comunidad comp estas"
+}
+}
